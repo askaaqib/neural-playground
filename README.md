@@ -4,6 +4,8 @@ A neural network written from scratch in JavaScript. Watch it learn to separate 
 
 **Live demo:** https://hafiz-aqib-akhtar.netlify.app/ai/neural-playground/
 
+![Cover](cover.png)
+
 ![Screenshot](screenshot.png)
 
 **Model:** None: the network, backpropagation and training loop are in nn.mjs.
